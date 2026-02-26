@@ -1,0 +1,24 @@
+@model product_List.cs.Models.Product
+
+@{
+    ViewData["Title"] = "Product Details";
+}
+
+<h2>Product Details</h2>
+
+@if (Model != null)
+{
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Price:</strong> @Model.Price</p>
+    <p><strong>Category:</strong> @Model.Category</p>
+
+   
+    @if (Model.Price > 1000)
+    {
+        <h3 style="color:red;">Premium Product</h3>
+    }
+}
+else
+{
+    <p>Product Not Found</p>
+} 
